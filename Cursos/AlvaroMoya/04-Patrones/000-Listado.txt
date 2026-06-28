@@ -1,0 +1,10 @@
+Catálogo de Patrones de Specification-Driven Development
+
+Patrón: Refinamiento de requisitos.
+Patrón: Generación de criterios de aceptación.
+Patrón: Descubrimiento de inconsistencias.
+Patrón: División de épicas.
+Patrón: Especificación de APIs.
+Patrón: Especificación de pruebas.
+Patrón: Especificación arquitectónica.
+Patrón: Gestión de contexto.
